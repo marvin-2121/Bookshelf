@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/routers/__pycache__/
+*.pyc
+
+# SQLite database
+backend/bookshelf.db
+
+# Node
+frontend/node_modules/
+
+# Vite build output
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
